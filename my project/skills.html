@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>劉丞凱 - 技能專長</title>
+    <style>
+        /* 使用 Inter 字體 */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9; /* 整個頁面的淺灰底色 */
+            color: #333;
+        }
+
+        /* 導覽列與標題區塊 - 淺藍色 */
+        header {
+            background-color: #007bff; 
+            color: white;
+            padding-bottom: 20px; 
+            text-align: center;
+        }
+        
+        /* 導覽列容器樣式 */
+        .main-nav {
+            display: flex; 
+            justify-content: center; 
+            flex-wrap: wrap; 
+            background-color: #0069d9; 
+            padding: 10px 5px;
+            margin-bottom: 20px;
+        }
+
+        .nav-item {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin: 5px 8px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-item:hover {
+            background-color: #0056b3;
+        }
+
+        .nav-item.active {
+            /* 標記當前頁面：skills.html */
+            background-color: #ffffff;
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        /* 主內容區塊 */
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto; 
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        blockquote {
+            font-size: 1.2em;
+            color: #ffffff;
+            margin: 10px auto;
+            max-width: 600px;
+            border-left: 5px solid white;
+            padding-left: 15px;
+            font-style: italic;
+        }
+
+        /* 內容區塊 (Card-like Sections) */
+        .content-block {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .content-block h2 {
+            color: #ffc107; /* 黃色系，代表技能與光明 */
+            border-bottom: 3px solid #ffc107; 
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 2em;
+            font-weight: 700;
+            text-align: center;
+        }
+        
+        /* 技能條容器 */
+        .skill-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            gap: 20px;
+            flex-wrap: wrap; /* 響應式佈局 */
+        }
+        
+        .skill-name {
+            min-width: 150px;
+            font-weight: bold;
+            color: #007bff;
+            font-size: 1.1em;
+        }
+        
+        .skill-bar-container {
+            flex-grow: 1;
+            background-color: #e9ecef;
+            border-radius: 50px;
+            height: 20px;
+            overflow: hidden;
+            max-width: 800px;
+        }
+        
+        .skill-bar {
+            height: 100%;
+            background-color: #28a745; /* 綠色，代表成長 */
+            text-align: right;
+            line-height: 20px;
+            color: white;
+            font-size: 0.8em;
+            padding-right: 10px;
+            box-sizing: border-box;
+            transition: width 1s ease-in-out;
+            border-radius: 50px 0 0 50px;
+        }
+
+        /* 軟體技能區塊的樣式 - 網格佈局 */
+        .software-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            padding-top: 20px;
+            text-align: center;
+            margin-bottom: 30px; /* 增加與技能條的間距 */
+        }
+
+        .software-card {
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background-color: #f8f9fa;
+        }
+
+        .software-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* 軟技能卡片的圖標尺寸 */
+        .software-card .icon {
+            font-size: 3em;
+            margin-bottom: 5px;
+            color: #007bff;
+        }
+
+        /* 頁尾區塊 - 深灰色 */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.9em;
+            margin-top: 20px;
+        }
+
+        /* 響應式調整 */
+        @media (max-width: 768px) {
+            .skill-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .skill-name {
+                width: 100%;
+                margin-bottom: 5px;
+            }
+            .skill-bar-container {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- 1. 頁首區塊 (Header) - 放置導覽列、主要標題和引言 -->
+    <header>
+        <!-- 導覽列：連結至 5 個頁面 -->
+        <nav class="main-nav">
+            <a href="index.html" class="nav-item">🏡 基本檔案</a>
+            <a href="hobbies.html" class="nav-item">🕹 興趣愛好</a>
+            <a href="skills.html" class="nav-item active">💡 技能專長</a>
+            <a href="experiences.html" class="nav-item">🗺 經歷成就</a>
+            <a href="goals.html" class="nav-item">🚀 未來展望</a>
+        </nav>
+
+        <h1>💡 技能專長</h1>
+        <blockquote>"技術是工具，創意是靈魂，讓兩者完美結合。"</blockquote>
+    </header>
+
+    <!-- 2. 主內容區塊 (Main) - 包含技能資訊 -->
+    <main>
+        
+        <!-- 內容區塊 A: 軟體技能 (Software Skills) -->
+        <section class="content-block" id="software">
+            <h2>💻 專業軟體操作與應用</h2>
+            <!-- 文案優化：更聚焦於 3D 建模與後期 -->
+            <p style="text-align: center; font-style: italic; color: #777; margin-bottom: 30px;">
+                我專注於 **3D 建模、動畫製作與影片後期調色**。透過跨軟體協作，能夠將設計概念從無到有，轉化為具有視覺衝擊力的多媒體作品。
+            </p>
+            
+            <!-- 軟體 Logo 卡片展示 (使用 software-grid) -->
+            <div class="software-grid">
+                
+                <!-- ZBrush 卡片 -->
+                <div class="software-card">
+                    <!-- 圖片大小控制在 100x100，置中顯示 -->
+                    <img src="images/下載 (2).png" alt="ZBrush Logo" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto; display: block; border-radius: 5px;">
+                    <div class="title" style="font-weight: bold; margin-top: 10px;">ZBrush</div>
+                    <small>高精度三維模型雕刻</small>
+                </div>
+                
+                <!-- DaVinci Resolve 卡片 -->
+                <div class="software-card">
+                    <!-- 圖片大小控制在 100x100，置中顯示 -->
+                    <img src="images/下載.jpg" alt="DaVinci Resolve Logo" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto; display: block; border-radius: 5px;">
+                    <div class="title" style="font-weight: bold; margin-top: 10px;">DaVinci Resolve</div>
+                    <small>高效影片剪輯與色彩校正</small>
+                </div>
+                
+                <!-- Blender 卡片 -->
+                <div class="software-card">
+                    <!-- 圖片大小控制在 100x100，置中顯示 -->
+                    <img src="images/下載.png" alt="Blender Logo" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto; display: block; border-radius: 5px;">
+                    <div class="title" style="font-weight: bold; margin-top: 10px;">Blender</div>
+                    <small>開源 3D 動畫與渲染</small>
+                </div>
+
+                <!-- 額外新增常用軟體卡片 -->
+                <div class="software-card">
+                    <img src="images/下載 (3).png" alt="SketchUp" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto; display: block; border-radius: 5px;"> 
+                    <div class="title" style="font-weight: bold; margin-top: 10px;">AutoCAD/SketchUp</div>
+                    <small>基礎平面設計與材質繪製</small>
+                </div>
+            </div>
+
+            <!-- 技能條列表：展示熟練度 -->
+            <h3 style="text-align: center; color: #007bff; margin: 40px 0 20px;">熟練度評級</h3>
+
+            <div class="skill-item">
+                <span class="skill-name">3D 建模與雕刻 (ZBrush/Blender)</span>
+                <div class="skill-bar-container">
+                    <div class="skill-bar" style="width: 90%; background-color: #28a745;">熟練 (90%)</div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <span class="skill-name">影片剪輯與調色 (DaVinci Resolve)</span>
+                <div class="skill-bar-container">
+                    <div class="skill-bar" style="width: 75%; background-color: #00bcd4;">精通 (75%)</div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <span class="skill-name">視覺敘事與分鏡繪製</span>
+                <div class="skill-bar-container">
+                    <div class="skill-bar" style="width: 75%; background-color: #ffc107;">中上 (75%)</div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <span class="skill-name">室內設計製圖 (AutoCAD/SketchUp)</span>
+                <div class="skill-bar-container">
+                    <div class="skill-bar" style="width: 70%; background-color: #6f42c1;">中等 (70%)</div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 內容區塊 B: 其他技能/軟實力 (Soft Skills) -->
+        <section class="content-block" id="soft-skills">
+            <h2>💡 核心軟實力與設計理念</h2>
+            <p style="text-align: center; font-style: italic; color: #777; margin-bottom: 30px;">
+                除了技術層面，以下的能力讓我能更好地溝通、合作並推動專案的成功。
+            </p>
+
+            <div class="software-grid">
+                <div class="software-card">
+                    <div class="icon">💬</div>
+                    <div class="title" style="font-weight: bold;">跨領域溝通</div>
+                    <small>能與不同背景的成員有效協作。</small>
+                </div>
+                <div class="software-card">
+                    <div class="icon">🔍</div>
+                    <div class="title" style="font-weight: bold;">視覺敏銳度</div>
+                    <small>對色彩、構圖和美學有高度敏感。</small>
+                </div>
+                <div class="software-card">
+                    <div class="icon">⏱️</div>
+                    <div class="title" style="font-weight: bold;">時間管理</div>
+                    <small>有效規劃排程，確保專案如期完成。</small>
+                </div>
+                <div class="software-card">
+                    <div class="icon">🔄</div>
+                    <div class="title" style="font-weight: bold;">快速學習</div>
+                    <small>面對新工具與技術能迅速上手。</small>
+                </div>
+            </div>
+            
+        </section>
+        
+    </main>
+
+    <!-- 3. 頁尾區塊 (Footer) - 放置版權或聯繫資訊 -->
+    <footer>
+        <p>&copy; 2025 劉丞凱 個人簡介網頁</p>
+    </footer>
+
+</body>
+</html>

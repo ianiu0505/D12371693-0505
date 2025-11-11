@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>劉丞凱 - 興趣與愛好</title>
+    <style>
+        /* 使用 Inter 字體 */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9; /* 整個頁面的淺灰底色 */
+            color: #333;
+        }
+
+        /* 導覽列與標題區塊 - 淺藍色 */
+        header {
+            background-color: #007bff; 
+            color: white;
+            padding-bottom: 20px; 
+            text-align: center;
+        }
+        
+        /* 導覽列容器樣式 */
+        .main-nav {
+            display: flex; 
+            justify-content: center; 
+            flex-wrap: wrap; 
+            background-color: #0069d9; 
+            padding: 10px 5px;
+            margin-bottom: 20px;
+        }
+
+        .nav-item {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin: 5px 8px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-item:hover {
+            background-color: #0056b3;
+        }
+
+        .nav-item.active {
+            /* 標記當前頁面：應該是 hobbies.html */
+            background-color: #ffffff;
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        /* 主內容區塊 */
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto; 
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        blockquote {
+            font-size: 1.2em;
+            color: #ffffff;
+            margin: 10px auto;
+            max-width: 600px;
+            border-left: 5px solid white;
+            padding-left: 15px;
+            font-style: italic;
+        }
+
+        /* 內容區塊 (Card-like Sections) */
+        .content-block {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .content-block h2 {
+            /* 調整新區塊的顏色，讓三個區塊有區別 */
+            color: #FF5722; /* 活力橙色，象徵熱情與挑戰 */
+            border-bottom: 3px solid #FF5722; 
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 2em;
+            font-weight: 700;
+            text-align: center;
+        }
+        
+        /* 針對第一個區塊 (寵物) 使用原來的綠色 */
+        #pets h2 {
+            color: #4CAF50;
+            border-bottom: 3px solid #4CAF50;
+        }
+
+        /* 針對第二個區塊 (遊戲) 使用藍色 */
+        #games h2 {
+            color: #007bff;
+            border-bottom: 3px solid #007bff;
+        }
+
+        /* 圖片畫廊樣式 (Gallery) */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap; /* 讓圖片空間不足時自動換行 */
+            gap: 15px; /* 圖片間距 */
+            justify-content: center; /* 圖片在畫廊中置中 */
+            padding: 10px 0;
+        }
+
+        /* 確保連結內的圖片也能繼承樣式 */
+        .gallery a {
+            display: block; /* 讓連結像區塊一樣包住圖片 */
+        }
+        
+        .gallery img {
+            /* 統一圖片尺寸，達到畫廊效果 */
+            width: 250px; 
+            height: 250px; 
+            object-fit: cover; /* 確保圖片裁剪以填滿空間，不變形 */
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 4px solid #eee;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05); /* 懸停時放大 */
+            box-shadow: 0 0 15px rgba(0, 123, 255, 0.6); /* 懸停時有藍色光暈 */
+            border: 4px solid #007bff; /* 懸停時有藍色邊框 */
+            z-index: 10;
+        }
+        
+        /* 頁尾區塊 - 深灰色 */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.9em;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- 1. 頁首區塊 (Header) - 放置導覽列、主要標題和引言 -->
+    <header>
+        <!-- 導覽列：連結至 5 個頁面 -->
+        <nav class="main-nav">
+            <a href="index.html" class="nav-item">🏡 基本檔案</a>
+            <a href="hobbies.html" class="nav-item active">🕹 興趣愛好</a>
+            <a href="skills.html" class="nav-item">💡 技能專長</a>
+            <a href="experiences.html" class="nav-item">🗺 經歷成就</a>
+            <a href="goals.html" class="nav-item">🚀 未來展望</a>
+        </nav>
+
+        <h1>興趣與愛好</h1>
+        <blockquote>"創作的靈感，來自於對生活的熱情與觀察"</blockquote>
+    </header>
+
+    <!-- 2. 主內容區塊 (Main) - 包含興趣愛好資訊 -->
+    <main>
+        
+        <!-- 內容區塊 A: 寵物時光 -->
+        <section class="content-block" id="pets">
+            <h2>🐾 我的療癒夥伴 - 寵物時光</h2>
+            <p style="text-align: center; font-style: italic; color: #777; margin-bottom: 25px;">
+                這些毛茸茸的朋友是我南漂生活中的精神支柱，為我帶來無盡的歡樂與溫暖。
+            </p>
+            
+            <div class="gallery">
+                <!-- 這張圖片現在是可點擊的，點擊後會在新分頁開啟完整圖片 -->
+                <a href="images/S__11182099_0.jpg" target="_blank" title="點擊查看完整照片">
+                    <img src="images/S__11182099_0.jpg" alt="可愛的寵物狗">
+                </a>
+                <img src="images/S__11182098_0.jpg" alt="寵物日常照">
+                <img src="images/S__58482700_0.jpg" alt="寵物特寫">
+                <img src="images/S__11182097_0.jpg" alt="寵物玩耍">
+            </div>
+            
+        </section>
+
+        <!-- 內容區塊 B: 遊戲熱情 -->
+        <section class="content-block" id="games">
+            <h2>🕹 數位世界的探索 - 遊戲熱情</h2>
+            <p style="text-align: center; font-style: italic; color: #777; margin-bottom: 25px;">
+                從遊戲中汲取靈感，學習敘事、設計與互動邏輯，這些都是多媒體動畫的重要養分。
+            </p>
+
+            <div class="gallery">
+                <img src="images/BA49EAC1-79D0-4DF2-A745-75A37A4E8470.jpg" alt="遊戲截圖 1">
+                <img src="images/S__11182096_0.jpg" alt="遊戲截圖 2">
+            </div>
+            
+            <p style="text-align: center; margin-top: 20px; font-weight: bold; color: #007bff;">
+                特別偏愛獨立遊戲和深度敘事的 RPG，它們的美術設計往往能給我帶來無限的創作啟發。
+            </p>
+        </section>
+
+        <!-- 內容區塊 C: 攝影與挑戰 (新增與文案優化) -->
+        <section class="content-block" id="challenges">
+            <h2>📸 追逐極限與光影 - 攝影與挑戰</h2>
+            
+            <!-- 優化後的描述文案 -->
+            <p style="text-align: center; font-style: italic; color: #777; margin-bottom: 25px;">
+                鏡頭記錄下的，不僅是眼前的風景，更是挑戰自我的熱血印記。無論是機車馳騁高山（如武陵），還是捕捉稍縱即逝的光線，我都熱衷於突破極限，並將這份感動化為影像。
+            </p>
+
+            <div class="gallery">
+                <img src="images/CFEC5FAF-E9C8-4ADE-A3DF-C027D5EF3D4E.jpg" alt="機車上武陵">
+                <img src="images/D26F9809-9C1C-409B-BDB6-B073ACE4B6AF.jpg" alt="旅途攝影 2">
+                <img src="images/457FB014-BCE5-4A61-80FB-88C84419B71C.jpg" alt="旅途攝影 3">
+                <img src="images/S__11182101.jpg" alt="海邊">
+            </div>
+            
+            <!-- 優化後的結語文案 -->
+            <p style="text-align: center; margin-top: 20px; font-weight: bold; color: #FF5722;">
+                每一次按下快門，都是對當下環境的深度觀察；每一次旅程，都是對未知潛能的探索。
+            </p>
+        </section>
+        
+    </main>
+
+    <!-- 3. 頁尾區塊 (Footer) - 放置版權或聯繫資訊 -->
+    <footer>
+        <p>&copy; 2025 劉丞凱 個人簡介網頁</p>
+    </footer>
+
+</body>
+</html>

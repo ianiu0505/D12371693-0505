@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>d12371693劉丞凱 - 個人簡介</title>
+    <!-- 使用 <style> 標籤直接定義 CSS，以實現更明顯的區塊分離 -->
+    <style>
+        /* 使用 Inter 字體 */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9; /* 整個頁面的淺灰底色 */
+            color: #333;
+        }
+
+        /* 導覽列與標題區塊 - 淺藍色 */
+        header {
+            background-color: #007bff; 
+            color: white;
+            padding-bottom: 20px; /* 將底部間距移到這裡 */
+            text-align: center;
+        }
+        
+        /* 導覽列容器樣式 */
+        .main-nav {
+            display: flex; /* 使用 Flexbox 排列 */
+            justify-content: center; /* 置中 */
+            flex-wrap: wrap; /* 空間不足時換行 (響應式) */
+            background-color: #0069d9; /* 導覽列的深藍背景 */
+            padding: 10px 5px;
+            margin-bottom: 20px;
+        }
+
+        .nav-item {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin: 5px 8px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-item:hover {
+            background-color: #0056b3;
+        }
+
+        .nav-item.active {
+            /* 標記當前頁面 */
+            background-color: #ffffff;
+            color: #007bff;
+            font-weight: bold;
+        }
+
+
+        /* 主內容區塊 */
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto; /* 置中顯示 */
+        }
+
+        /* 第一個 Section (學歷) - 淺綠色 */
+        #academics {
+            background-color: #e6f7ff; /* 淺藍綠色，讓區塊獨立出來 */
+            padding: 30px;
+            margin-bottom: 20px; /* 增加下方間距 */
+            border-radius: 8px; /* 圓角 */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* 第二個 Section (地圖與圖片) - 淺粉色 */
+        #media-location {
+            background-color: #fff0f5; /* 淺粉色 */
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        blockquote {
+            font-size: 1.2em;
+            color: #ffffff;
+            margin: 10px auto;
+            max-width: 600px;
+            border-left: 5px solid white;
+            padding-left: 15px;
+            font-style: italic;
+        }
+
+        /* 圖片樣式 */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            margin: 15px 0;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* 頁尾區塊 - 深灰色 */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.9em;
+        }
+
+        iframe {
+            max-width: 100%;
+            height: 400px; /* 調整地圖高度 */
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- 1. 頁首區塊 (Header) - 放置導覽列、主要標題和引言 -->
+    <header>
+        <!-- 導覽列：連結至 5 個頁面 -->
+        <nav class="main-nav">
+            <!-- index.html 是當前頁面，所以加上 .active 樣式 -->
+            <a href="index.html" class="nav-item active">🏡 基本檔案</a>
+            <a href="hobbies.html" class="nav-item">🕹 興趣愛好</a>
+            <a href="skills.html" class="nav-item">💡 技能專長</a>
+            <a href="experiences.html" class="nav-item">🗺 經歷成就</a>
+            <a href="goals.html" class="nav-item">🚀 未來展望</a>
+        </nav>
+
+        <h1>劉丞凱 - 個人簡介</h1>
+        <blockquote>"一個南飄的大學生"</blockquote>
+    </header>
+
+    <!-- 2. 主內容區塊 (Main) - 包含所有主要的內容分區 -->
+    <main>
+        
+        <!-- 內容區塊 A: 學歷與簡介 -->
+        <!-- 使用 ID 方便 CSS 區分樣式 -->
+        <section id="academics">
+            <h2>學歷</h2>
+            
+            <p>目前就讀於 台南應用科技大學 多媒體動畫系</p>
+            <p>畢業於 新北市立瑞芳高工 - 室內空間設計科</p>
+            
+            <p><a href="https://www.tut.edu.tw/" target="_blank" style="color: #007bff; text-decoration: none; font-weight: bold;">前往了解更多 (台南應用科技大學)</a></p>
+        </section>
+
+        <!-- 內容區塊 B: 圖片與地圖 (視覺內容) -->
+        <section id="media-location">
+            <h2>我的校園位置與標誌</h2>
+            
+            <!-- 修正後的圖片連結：使用一個真實的圖片URL，確保圖片能顯示 -->
+            <!-- 
+                如果您想使用本地圖片檔案 (例如您的 "images/南應大logo.jpg")，
+                請將 src 替換為: src="images/南應大logo.jpg"
+            -->
+            <img 
+                src="images/南應大logo.jpg"
+                alt=南應大logo
+                title="台南應用科技大學校徽"
+            >
+            
+            <!-- 地圖 -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3671.575867916629!2d120.236592!3d23.0393401!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346e7747c27fc4c5%3A0x8f336b40888d840!2z5Y-w5Y2X5oeJ55So56eR5oqA5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1759818250361!5m2!1szh-TW!2stw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            
+        </section>
+        
+    </main>
+
+    <!-- 3. 頁尾區塊 (Footer) - 放置版權或聯繫資訊 -->
+    <footer>
+        <p>&copy; 2025 劉丞凱 個人簡介網頁</p>
+    </footer>
+
+</body>
+</html>

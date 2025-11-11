@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>劉丞凱 - 未來展望</title>
+    <style>
+        /* 使用 Inter 字體 */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9; /* 整個頁面的淺灰底色 */
+            color: #333;
+        }
+
+        /* 導覽列與標題區塊 - 淺藍色 */
+        header {
+            background-color: #007bff; 
+            color: white;
+            padding-bottom: 20px; 
+            text-align: center;
+        }
+        
+        /* 導覽列容器樣式 */
+        .main-nav {
+            display: flex; 
+            justify-content: center; 
+            flex-wrap: wrap; 
+            background-color: #0069d9; 
+            padding: 10px 5px;
+            margin-bottom: 20px;
+        }
+
+        .nav-item {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin: 5px 8px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-item:hover {
+            background-color: #0056b3;
+        }
+
+        .nav-item.active {
+            /* 標記當前頁面：goals.html */
+            background-color: #ffffff;
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        /* 主內容區塊 */
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto; 
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        blockquote {
+            font-size: 1.2em;
+            color: #ffffff;
+            margin: 10px auto;
+            max-width: 600px;
+            /* 調整邊界顏色與 header 保持一致，作為裝飾 */
+            border-left: 5px solid #5cd6ff; 
+            padding-left: 15px;
+            font-style: italic;
+        }
+
+        /* 內容區塊 (Card-like Sections) */
+        .content-block {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* 內容區塊標題顏色：使用紅色/橙色系，代表目標與動力 */
+        .content-block h2 {
+            color: #dc3545; /* 醒目的深紅色，代表專注與決心 */
+            border-bottom: 3px solid #dc3545; 
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 2em;
+            font-weight: 700;
+            text-align: center;
+        }
+        
+        /* 目標列表樣式 */
+        .goal-list {
+            list-style: none; /* 移除預設點點 */
+            padding: 0;
+            margin: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        /* 單一目標卡片 */
+        .goal-card {
+            background-color: #fffaf0; /* 淺米白色背景 */
+            border-top: 5px solid #dc3545; /* 頂部紅色邊條 */
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .goal-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 50, 100, 0.15);
+        }
+
+        .goal-card h3 {
+            color: #007bff; /* 標題顏色 */
+            margin-top: 0;
+            font-size: 1.3em;
+        }
+        
+        .goal-card p {
+            font-size: 0.95em;
+            line-height: 1.6;
+            color: #555;
+        }
+        
+        /* 頁尾區塊 - 深灰色 */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.9em;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- 1. 頁首區塊 (Header) - 放置導覽列、主要標題和引言 -->
+    <header>
+        <!-- 導覽列：連結至 5 個頁面 -->
+        <nav class="main-nav">
+            <a href="index.html" class="nav-item">🏡 基本檔案</a>
+            <a href="hobbies.html" class="nav-item">🕹 興趣愛好</a>
+            <a href="skills.html" class="nav-item">💡 技能專長</a>
+            <a href="experiences.html" class="nav-item">🗺 經歷成就</a>
+            <a href="goals.html" class="nav-item active">🚀 未來展望</a>
+        </nav>
+
+        <h1>🚀 未來展望：設定航向</h1>
+        <blockquote>"目光所及，皆為挑戰；腳步所向，皆是成長。"</blockquote>
+    </header>
+
+    <!-- 2. 主內容區塊 (Main) - 包含目標與願景 -->
+    <main>
+        
+        <!-- 內容區塊 A: 近期目標 (Short-Term Goals) -->
+        <section class="content-block" id="short-term-goals">
+            <h2>🎯 近期目標 (未來 12 個月)</h2>
+            <p style="text-align: center; font-style: italic; color: #777; margin-bottom: 30px;">
+                專注於技術精進與實戰經驗累積，以優化個人作品集並順利進入職場為導向。
+            </p>
+            
+            <ul class="goal-list">
+                
+                <!-- 目標 1: 3D 雕刻專精 -->
+                <li class="goal-card">
+                    <h3>精通進階 3D 雕刻與貼圖 <span style="float: right; color: #dc3545;">(ZBrush/Substance)</span></h3>
+                    <p>深度掌握 ZBrush 的 ZRemesher、Polygroup 等進階功能，並結合 Substance Painter 製作高真實感的 PBR 材質與貼圖，完成一套風格化的 **3D 角色模型**，作為畢業作品集的核心。</p>
+                </li>
+                
+                <!-- 目標 2: 後期製作強化 -->
+                <li class="goal-card">
+                    <h3>DaVinci Resolve 色彩科學應用 <span style="float: right; color: #007bff;">(電影級調色)</span></h3>
+                    <p>從理論到實踐，深化對色彩學和 DaVinci Resolve 中 LUTs、Node 結構的理解，目標是能獨立完成電影短片或 MV 的專業級色彩校正與調色工作。</p>
+                </li>
+                
+                <!-- 目標 3: 實習經驗 -->
+                <li class="goal-card">
+                    <h3>爭取 3D 動畫或 VFX 相關實習機會 <span style="float: right; color: #28a745;">(業界接軌)</span></h3>
+                    <p>在畢業前主動尋求影視後期或遊戲美術公司的實習機會，將學術技能投入到真實的商業專案流程中，了解產業標準和團隊協作的模式。</p>
+                </li>
+
+                <!-- 目標 4: 基礎程式能力 -->
+                <li class="goal-card">
+                    <h3>學習基礎 Python 程式設計 <span style="float: right; color: #ffc107;">(自動化流程)</span></h3>
+                    <p>學習 Python 基礎知識，目標是應用於 Blender 等 3D 軟體的腳本編寫，以實現重複性任務的自動化，提高工作效率，為未來流程化工作打下基礎。</p>
+                </li>
+
+            </ul>
+        </section>
+
+        <!-- 內容區塊 B: 長期願景 (Long-Term Vision) -->
+        <section class="content-block" id="long-term-vision">
+            <h2>🌠 長期願景 (職涯規劃)</h2>
+            <p style="text-align: center; font-style: italic; color: #777; margin-bottom: 30px;">
+                將熱情與專業結合，在數位創作領域中持續發光發熱。
+            </p>
+            
+            <ul class="goal-list">
+                <!-- 願景 1: 成為專業藝術家 -->
+                <li class="goal-card" style="border-top-color: #6f42c1;">
+                    <h3>成為頂尖 3D 角色建模師</h3>
+                    <p>在五年內，目標是在國內或國際知名的遊戲或動畫工作室擔任資深 3D 角色建模師，專注於創造複雜且富有生命力的數位角色。</p>
+                </li>
+                
+                <!-- 願景 2: 獨立創作 -->
+                <li class="goal-card" style="border-top-color: #17a2b8;">
+                    <h3>推動個人獨立短片計畫</h3>
+                    <p>在具備穩固的職場經驗後，結合自身的導演與後期製作能力，獨立完成一部高質量的 3D 動畫短片，並參加國際影展，實現個人創作的夢想。</p>
+                </li>
+                
+                <!-- 願景 3: 知識分享 -->
+                <li class="goal-card" style="border-top-color: #28a745;">
+                    <h3>知識分享與產業回饋</h3>
+                    <p>透過線上教學或講座，將自己在 3D 雕刻、燈光渲染和影片後期方面的實戰經驗傳授給後進，推動華人多媒體動畫產業的發展。</p>
+                </li>
+            </ul>
+        </section>
+        
+    </main>
+
+    <!-- 3. 頁尾區塊 (Footer) - 放置版權或聯繫資訊 -->
+    <footer>
+        <p>&copy; 2025 劉丞凱 個人簡介網頁</p>
+    </footer>
+
+</body>
+</html>
